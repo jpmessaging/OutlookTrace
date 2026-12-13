@@ -4,9 +4,9 @@
 
 OutlookTrace.psm1 is a PowerShell script to collect several traces related to Microsoft Outlook
 
-[Download](https://github.com/jpmessaging/OutlookTrace/releases/download/v2026-11-18/OutlookTrace.psm1)
+[Download](https://github.com/jpmessaging/OutlookTrace/releases/download/v2026-12-12/OutlookTrace.psm1)
 
-SHA256: `6129F39A2A440C7F2B7271C157D1949F2DBB932F56D7B34CAD0055DCEA5CABAD`
+SHA256: `21D32F51F4F01D417E91FE7038A122F2959FBE4467A771706169C9BB1E6AEC22`
 
 You can get the file hash with `Get-FileHash`:
 

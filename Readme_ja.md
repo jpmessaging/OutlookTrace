@@ -4,9 +4,9 @@
 
 OutlookTrace.psm1 は Outlook に関する情報採取用の PowerShell スクリプトです。
 
-[ダウンロード](https://github.com/jpmessaging/OutlookTrace/releases/download/v2026-11-18/OutlookTrace.psm1)
+[ダウンロード](https://github.com/jpmessaging/OutlookTrace/releases/download/v2026-12-12/OutlookTrace.psm1)
 
-SHA256: `6129F39A2A440C7F2B7271C157D1949F2DBB932F56D7B34CAD0055DCEA5CABAD`
+SHA256: `21D32F51F4F01D417E91FE7038A122F2959FBE4467A771706169C9BB1E6AEC22`
 
 `Get-FileHash` コマンドでファイル ハッシュを取得できます:
 
